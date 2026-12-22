@@ -50,5 +50,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/erenseymen/android-tv-remote.git
-        tag: v1.1.3
-        commit: 1f0290433575ece27219da73019eb24c625856bb
+        tag: v1.2.0
+        commit: 55dec92203b42b739080746d51c2353617c2f871
