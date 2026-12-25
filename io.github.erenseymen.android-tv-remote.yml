@@ -10,8 +10,6 @@ finish-args:
   - --share=ipc
   - --socket=fallback-x11
   - --device=dri
-  # D-Bus access for MPRIS media player controls
-  - --own-name=org.mpris.MediaPlayer2.AndroidTVRemote
 
 build-options:
   env:
@@ -27,8 +25,8 @@ modules:
       - install -Dm644 scrcpy-server /app/share/scrcpy/scrcpy-server
     sources:
       - type: file
-        url: https://github.com/Genymobile/scrcpy/releases/download/v3.1/scrcpy-server-v3.1
-        sha256: 958f0944a62f23b1f33a16e9eb14844c1a04b882ca175a738c16d23cb22b86c0
+        url: https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-server-v5.2
+        sha256: 24c077cb675b72adfa759e9d46a561585201a999fba172e196de85c71aae7e56
         dest-filename: scrcpy-server
 
   - name: python3-adb-shell
@@ -50,5 +48,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/erenseymen/android-tv-remote.git
-        tag: v1.1.3
-        commit: 1f0290433575ece27219da73019eb24c625856bb
+        tag: v1.4.0
+        commit: 01cb271e0bb2ca50b932d82c57e74506bb8ea2ad
